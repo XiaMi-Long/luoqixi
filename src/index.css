@@ -1,0 +1,69 @@
+:root {
+  --bg: #050812;
+  --bg-2: #09111f;
+  --surface: rgba(13, 25, 43, 0.78);
+  --surface-strong: rgba(18, 34, 58, 0.92);
+  --surface-soft: rgba(169, 225, 255, 0.08);
+  --line: rgba(170, 222, 255, 0.22);
+  --line-strong: rgba(171, 230, 255, 0.42);
+  --text: #d8e7ed;
+  --muted: #91aab8;
+  --faint: #5f7789;
+  --heading: #f4fbff;
+  --water: #74ddff;
+  --water-strong: #a7efff;
+  --gold: #d8c487;
+  --ink: #07111e;
+  --danger-depth: #03050a;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+  --radius: 8px;
+  --content: min(1180px, calc(100vw - 96px));
+  --serif: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --sans: 'Noto Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
+  --mono: 'Cascadia Mono', 'Consolas', monospace;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-synthesis: none;
+  line-height: 1.72;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 1180px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 8%, rgba(61, 157, 216, 0.2), transparent 28rem),
+    radial-gradient(circle at 80% 18%, rgba(178, 219, 255, 0.11), transparent 30rem),
+    linear-gradient(180deg, #03050b 0%, #07101e 34%, #030711 100%);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--ink);
+  background: var(--water-strong);
+}
